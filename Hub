@@ -1,0 +1,55 @@
+local OrionLib = loadstring(game:HttpGet("https://raw.githubusercontent.com/jensonhirst/Orion/main/source"))()
+
+
+OrionLib:MakeNotification({
+    Name = "Sbr ya  Loading...",
+    Content = "Harap tunggu sebentar",
+    Image = "rbxassetid://80119035902692",
+    Time = 3
+})
+
+wait(3)
+
+
+local Window = OrionLib:MakeWindow({
+    Name = "RilzzKing | Script Hub",
+    HidePremium = false,
+    SaveConfig = true,
+    ConfigFolder = "ConFig Rilzz",
+    IntroEnabled = true,
+    IntroText = "Lagi otw",
+    IntroIcon = "rbxassetid://80119035902692",  
+    Dragable = true  
+})
+
+-- Tab Universal Scripts
+local UniversalTab = Window:MakeTab({
+    Name = "Universal Scripts",
+    Icon = "rbxassetid://80119035902692",  
+    PremiumOnly = false
+})
+
+UniversalTab:AddButton({
+    Name = "TROLL HUB",
+    Callback = function()
+    local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com/syarifazzaril-web/Troll-hubV2/refs/heads/main/Hub')))()
+    end
+})
+
+-- Tab Game Specific Scripts
+local GameTab = Window:MakeTab({
+    Name = "Game Scripts",
+    Icon = "rbxassetid://80119035902692",  
+    PremiumOnly = false
+})
+
+GameTab:AddButton({
+    Name = "Last Letter Hub",
+    Callback = function()
+        local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com/syarifazzaril-web/LAST-LetterV2/refs/heads/main/HUB')))()
+    end
+})
+
+
+
+OrionLib:Init()
